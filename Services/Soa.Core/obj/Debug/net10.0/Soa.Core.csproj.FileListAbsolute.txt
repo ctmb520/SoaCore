@@ -11,3 +11,4 @@ E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.dll
 E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\refint\Soa.Core.dll
 E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.pdb
 E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\ref\Soa.Core.dll
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.sourcelink.json

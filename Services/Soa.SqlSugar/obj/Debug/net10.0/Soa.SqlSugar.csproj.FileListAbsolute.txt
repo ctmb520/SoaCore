@@ -15,3 +15,4 @@ E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.Core.dll
 E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.Core.pdb
 E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.Core.xml
 E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlS.C4E4F1CC.Up2Date
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlSugar.sourcelink.json

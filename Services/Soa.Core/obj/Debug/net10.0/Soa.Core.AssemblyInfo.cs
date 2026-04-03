@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Soa.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5352b3ffb7d99e98e4ed5a373eb32974162a37c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Soa.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Soa.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,13 @@
+E:\NewWork\SoaCore\Services\Soa.Core\bin\Debug\net10.0\Soa.Core.deps.json
+E:\NewWork\SoaCore\Services\Soa.Core\bin\Debug\net10.0\Soa.Core.dll
+E:\NewWork\SoaCore\Services\Soa.Core\bin\Debug\net10.0\Soa.Core.pdb
+E:\NewWork\SoaCore\Services\Soa.Core\bin\Debug\net10.0\Soa.Core.xml
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.csproj.AssemblyReference.cache
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.AssemblyInfoInputs.cache
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.AssemblyInfo.cs
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.csproj.CoreCompileInputs.cache
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.dll
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\refint\Soa.Core.dll
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\Soa.Core.pdb
+E:\NewWork\SoaCore\Services\Soa.Core\obj\Debug\net10.0\ref\Soa.Core.dll

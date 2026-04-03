@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11612.150 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{EB1D4414-8AA8-47BD-92E5-DE8189FC2E72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Soa.Core", "Services\Soa.Core\Soa.Core.csproj", "{31D9B286-D788-4F26-93DB-5BDD36425AEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Soa.SqlSugar", "Services\Soa.SqlSugar\Soa.SqlSugar.csproj", "{86AEF0CC-80E4-D9FB-0E6F-E9F0F784DDAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31D9B286-D788-4F26-93DB-5BDD36425AEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31D9B286-D788-4F26-93DB-5BDD36425AEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31D9B286-D788-4F26-93DB-5BDD36425AEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31D9B286-D788-4F26-93DB-5BDD36425AEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86AEF0CC-80E4-D9FB-0E6F-E9F0F784DDAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86AEF0CC-80E4-D9FB-0E6F-E9F0F784DDAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86AEF0CC-80E4-D9FB-0E6F-E9F0F784DDAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86AEF0CC-80E4-D9FB-0E6F-E9F0F784DDAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{31D9B286-D788-4F26-93DB-5BDD36425AEE} = {EB1D4414-8AA8-47BD-92E5-DE8189FC2E72}
+		{86AEF0CC-80E4-D9FB-0E6F-E9F0F784DDAC} = {EB1D4414-8AA8-47BD-92E5-DE8189FC2E72}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1FCEBAC-12A7-46D6-985E-9ED4A50B1296}
+	EndGlobalSection
+EndGlobal

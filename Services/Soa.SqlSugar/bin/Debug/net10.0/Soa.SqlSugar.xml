@@ -1,0 +1,617 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Soa.SqlSugar</name>
+    </assembly>
+    <members>
+        <member name="T:Soa.SqlSugar.SqlsugarConst">
+            <summary>
+            系统常量
+            </summary>
+        </member>
+        <member name="F:Soa.SqlSugar.SqlsugarConst.DB_Default">
+            <summary>
+            默认库 ConfigId
+            </summary>
+        </member>
+        <member name="F:Soa.SqlSugar.SqlsugarConst.DB_U8">
+            <summary>
+            U8 库
+            </summary>
+        </member>
+        <member name="F:Soa.SqlSugar.SqlsugarConst.DB_Test">
+            <summary>
+            测试库
+            </summary>
+        </member>
+        <member name="F:Soa.SqlSugar.SqlsugarConst.ConfigPath">
+            <summary>
+            配置节点
+            </summary>
+        </member>
+        <member name="F:Soa.SqlSugar.SqlsugarConst.SnowflakePath">
+            <summary>
+            雪花算法配置节点
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.DbContext">
+            <summary>
+            数据库上下文对象
+            </summary>
+        </member>
+        <member name="F:Soa.SqlSugar.DbContext.DbConfigs">
+            <summary>
+            读取配置文件中的 SqlSugarSettings:ConnectionStrings 节点
+            </summary>
+        </member>
+        <member name="F:Soa.SqlSugar.DbContext.Db">
+            <summary>
+            SqlSugar 数据库实例
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.GetDb">
+            <summary>
+            获取默认数据库
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.GetDb(System.String)">
+            <summary>
+            获取指定库
+            </summary>
+            <param name="configId">库标识</param>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.GetTenant">
+            <summary>
+            获取租户对象
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.LoadDbConfigs">
+            <summary>
+            加载数据库配置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.BuildConnectionConfigs">
+            <summary>
+            构建 SqlSugar 连接配置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.ExternalServicesSetting(SqlSugar.SqlSugarScopeProvider,Soa.SqlSugar.SqlSugarConfig)">
+            <summary>
+            实体扩展配置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.AopSetting(SqlSugar.SqlSugarScopeProvider)">
+            <summary>
+            AOP 设置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.MoreSetting(SqlSugar.SqlSugarScopeProvider)">
+            <summary>
+            更多配置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.FilterSetting(SqlSugar.SqlSugarScopeProvider)">
+            <summary>
+            过滤器设置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.LogicDeletedEntityFilter(SqlSugar.SqlSugarScopeProvider)">
+            <summary>
+            假删除过滤器
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContext.WriteSqlLog(System.String)">
+            <summary>
+            输出 SQL 日志
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.DbContextLock">
+            <summary>
+            数据库上下文对象
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.DbContextLock.DbConfigs">
+            <summary>
+            读取配置文件中的 SqlSugarSettings:ConnectionStrings 节点
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.GetDb">
+            <summary>
+            获取默认数据库
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.GetDb(System.String)">
+            <summary>
+            获取指定库
+            </summary>
+            <param name="configId">库标识</param>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.GetTenant">
+            <summary>
+            获取租户对象
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.LoadDbConfigs">
+            <summary>
+            加载数据库配置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.BuildConnectionConfigs">
+            <summary>
+            构建 SqlSugar 连接配置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.ExternalServicesSetting(SqlSugar.SqlSugarScopeProvider,Soa.SqlSugar.SqlSugarConfig)">
+            <summary>
+            实体扩展配置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.AopSetting(SqlSugar.SqlSugarScopeProvider)">
+            <summary>
+            AOP 设置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.MoreSetting(SqlSugar.SqlSugarScopeProvider)">
+            <summary>
+            更多配置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.FilterSetting(SqlSugar.SqlSugarScopeProvider)">
+            <summary>
+            过滤器设置
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.LogicDeletedEntityFilter(SqlSugar.SqlSugarScopeProvider)">
+            <summary>
+            假删除过滤器
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbContextLock.WriteSqlLog(System.String)">
+            <summary>
+            输出 SQL 日志
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.DbRepository`1">
+            <summary>
+            仓储模式对象
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.InsertOrBulkCopy(System.Collections.Generic.List{`0},System.Int32)">
+            <summary>
+            批量插入判断走普通导入还是大数据
+            </summary>
+            <param name="data">数据</param>
+            <param name="threshold">阈值</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,`0}},System.Int32)">
+            <summary>
+            获取列表指定多个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <param name="take">获取所有数量值为0</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Object}},SqlSugar.OrderByType,System.Int32)">
+            <summary>
+            根据条件查询数据
+            </summary>
+            <param name="predicate">条件表达式树</param>
+            <param name="orderByPredicate">排序字段，如e=>e.date</param>
+            <param name="orderByType">升，降</param>
+            <param name="take">获取所有数量值为0</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.String,System.Int32)">
+            <summary>
+            根据条件查询数据
+            </summary>
+            <param name="predicate">条件表达式树</param>
+            <param name="strOrderByFileds">排序字段，如name asc,age desc</param>
+            <param name="take">获取所有数量值为0</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.String}})">
+            <summary>
+            获取列表指定单个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Int64}})">
+            <summary>
+            获取列表指定单个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetPageListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.String,System.Int32,System.Int32)">
+            <summary>
+            根据条件查询分页数据
+            </summary>
+            <param name="predicate"></param>
+            <param name="orderBy"></param>
+            <param name="pageIndex">当前页面索引</param>
+            <param name="pageSize">分布大小</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetPageListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Object}},SqlSugar.OrderByType,System.Int32,System.Int32)">
+            <summary>
+            根据条件查询分页数据
+            </summary>
+            <param name="predicate">判断集合</param>
+            <param name="orderByType">排序方式</param>
+            <param name="pageIndex">当前页面索引</param>
+            <param name="pageSize">分布大小</param>
+            <param name="orderByExpression"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetFirstAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.String}})">
+            <summary>
+            获取指定表的单个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetFirstAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Int64}})">
+            <summary>
+            获取指定表的单个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.SqlQueryable(System.String)">
+            <summary>
+            执行sql语句并返回List T
+            </summary>
+            <param name="sql"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetDbTables">
+             <summary>
+            获取所有的表
+             </summary>
+             <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.DbRepository`1.GetDbTablesColumns(System.String)">
+             <summary>
+            获取表下面所有的字段
+             </summary>
+             <param name="tableName"></param>
+             <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetByIdsAsync(System.Object[])">
+            <summary>
+            根据主值列表查询数据
+            </summary>
+            <param name="lstIds">数组</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.InsertOrBulkCopy(System.Collections.Generic.List{`0},System.Int32)">
+            <summary>
+            批量插入判断走普通导入还是大数据
+            </summary>
+            <param name="data">数据</param>
+            <param name="threshold">阈值</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,`0}},System.Int32)">
+            <summary>
+            获取列表指定多个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <param name="take">记录数</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.String,System.Int32)">
+            <summary>
+            根据条件查询数据
+            </summary>
+            <param name="predicate">条件表达式树</param>
+            <param name="strOrderByFileds">排序字段，如name asc,age desc</param>
+            <param name="take">获取所有数量值为0</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Object}},SqlSugar.OrderByType,System.Int32)">
+            <summary>
+            根据条件查询数据
+            </summary>
+            <param name="predicate">条件表达式树</param>
+            <param name="orderByPredicate">排序字段，如e=>e.date</param>
+            <param name="orderByType">升，降</param>
+            <param name="take">获取所有数量值为0</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.String}})">
+            <summary>
+            获取列表指定单个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetListAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Int64}})">
+            <summary>
+            获取列表指定单个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetFirstAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.String}})">
+            <summary>
+            获取指定表的单个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetFirstAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Int64}})">
+            <summary>
+            获取指定表的单个字段
+            </summary>
+            <param name="whereExpression">查询条件</param>
+            <param name="selectExpression">查询字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetDbTables">
+             <summary>
+            获取所有的表
+             </summary>
+             <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.IRepository`1.GetDbTablesColumns(System.String)">
+            <summary>
+                获取表下面所有的字段
+            </summary>
+            <param name="tableName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Soa.SqlSugar.SqlSugarConfig">
+            <summary>
+            SqlSugar 数据库配置
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlSugarConfig.IsUnderLine">
+            <summary>
+            是否驼峰转下划线
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlSugarConfig.EnableReadWriteSeparate">
+            <summary>
+            当前连接是否启用读写分离
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlSugarConfig.SlaveConnections">
+            <summary>
+            当前连接的从库配置
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.PrimaryKeyEntity">
+            <summary>
+            主键实体基类
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.PrimaryKeyEntity.Id">
+            <summary>
+            主键Id
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.PrimaryKeyEntity.ExtJson">
+            <summary>
+            拓展信息
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.BaseEntity">
+            <summary>
+            框架实体基类
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.BaseEntity.F_CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.BaseEntity.F_CreateName">
+            <summary>
+            创建人
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.BaseEntity.F_UpdateName">
+            <summary>
+            更新人
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.BaseEntity.F_UpdateTime">
+            <summary>
+            更新时间
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.BaseEntity.F_IsDelete">
+            <summary>
+            软删除
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.ISqlSugarEntitySeedData`1">
+            <summary>
+            实体种子数据接口
+            </summary>
+            <typeparam name="TEntity"></typeparam>
+        </member>
+        <member name="M:Soa.SqlSugar.ISqlSugarEntitySeedData`1.SeedData">
+            <summary>
+            种子数据
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:Soa.SqlSugar.Startup">
+            <summary>
+            AppStartup启动类
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.Startup.ConfigureServices(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            ConfigureServices中不能解析服务，比如App.GetService()，尤其是不能在ConfigureServices中获取诸如缓存等数据进行初始化，应该在Configure中进行
+            服务都还没初始化完成，会导致内存中存在多份 IOC 容器！！
+            正确应该在 Configure 中，这个时候服务（IServiceCollection 已经完成 BuildServiceProvider() 操作了
+            </summary>
+            <param name="services"></param>
+        </member>
+        <member name="M:Soa.SqlSugar.Startup.CheckConnectionValid(SqlSugar.SqlSugarProvider)">
+            <summary>
+            检查数据库连接字符串是否有效
+            </summary>
+            <param name="connection">数据库连接对象</param>
+        </member>
+        <member name="T:Soa.SqlSugar.CodeFirstUtils">
+            <summary>
+            CodeFirst功能类
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.CodeFirstUtils.CodeFirst(Soa.Core.BaseOptions,System.String)">
+            <summary>
+             CodeFirst生成数据库表结构和种子数据
+            </summary>
+            <param name="options">codefirst选项</param>
+            <param name="assemblyName">程序集名称</param>
+        </member>
+        <member name="M:Soa.SqlSugar.CodeFirstUtils.InitTable(System.String)">
+            <summary>
+            初始化数据库表结构
+            </summary>
+            <param name="assemblyName">程序集名称</param>
+        </member>
+        <member name="M:Soa.SqlSugar.CodeFirstUtils.InitSeedData(System.String)">
+            <summary>
+            初始化种子数据
+            </summary>
+            <param name="assemblyName">程序集名称</param>
+        </member>
+        <member name="M:Soa.SqlSugar.CodeFirstUtils.HasImplementedRawGeneric(System.Type,System.Type)">
+            <summary>
+            判断类型是否实现某个泛型
+            </summary>
+            <param name="type">类型</param>
+            <param name="generic">泛型类型</param>
+            <returns>bool</returns>
+        </member>
+        <member name="M:Soa.SqlSugar.CodeFirstUtils.IsIgnoreColumn(System.Reflection.PropertyInfo)">
+            <summary>
+            排除SqlSugar忽略的列
+            </summary>
+            <param name="pi"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Soa.SqlSugar.SqlsugarColumnInfo">
+            <summary>
+            Sqlsugar字段信息
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlsugarColumnInfo.ColumnName">
+            <summary>
+            字段名称
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlsugarColumnInfo.IsPrimarykey">
+            <summary>
+            是否主键
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlsugarColumnInfo.DataType">
+            <summary>
+            字段类型
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlsugarColumnInfo.ColumnDescription">
+            <summary>
+            字段注释
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.SqlSugarTableInfo">
+            <summary>
+            Sqlsugar表信息
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlSugarTableInfo.ConfigId">
+             <summary>
+             所属库
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlSugarTableInfo.TableName">
+            <summary>
+            表名称
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlSugarTableInfo.EntityName">
+            <summary>
+            实体名
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlSugarTableInfo.TableDescription">
+            <summary>
+            表注释
+            </summary>
+        </member>
+        <member name="P:Soa.SqlSugar.SqlSugarTableInfo.Columns">
+            <summary>
+            表字段
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.SeedDataUtil">
+            <summary>
+            种子数据工具类
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.SeedDataRecords`1">
+            <summary>
+            种子数据格式实体类,遵循Navicat导出json格式
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="P:Soa.SqlSugar.SeedDataRecords`1.Records">
+            <summary>
+            数据
+            </summary>
+        </member>
+        <member name="T:Soa.SqlSugar.SqlSugarUtils">
+            <summary>
+            Sqlusgar通用功能
+            </summary>
+        </member>
+        <member name="M:Soa.SqlSugar.SqlSugarUtils.GetTablesByAttribute``1">
+            <summary>
+            根据特性获取所有表信息
+            </summary>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.SqlSugarUtils.GetTableColumns(System.String,System.String)">
+            <summary>
+            获取字段信息
+            </summary>
+            <param name="configId"></param>
+            <param name="tableName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.SqlSugarUtils.ConvertDataType(System.String)">
+            <summary>
+            数据库字段类型转.NET类型
+            </summary>
+            <param name="dataType">字段类型</param>
+            <returns></returns>
+        </member>
+        <member name="M:Soa.SqlSugar.SqlSugarUtils.IsCommonColumn(System.String)">
+            <summary>
+            是否通用字段
+            </summary>
+            <param name="columnName">字段名</param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

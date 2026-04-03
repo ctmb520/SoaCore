@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+	  <NoWarn>1701;1702;8616;1591;8618;8619;8629;8602;8603;8604;8625;8765</NoWarn>
+	  <DocumentationFile>Soa.SqlSugar.xml</DocumentationFile>
+	  <ImplicitUsings>enable</ImplicitUsings>
+	  <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SqlSugarCore" Version="5.1.4.215-preview05" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Soa.Core\Soa.Core.csproj" />
+  </ItemGroup>
+
+</Project>

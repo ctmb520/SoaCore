@@ -1,0 +1,58 @@
+{
+  "SqlSugarSnowflake": {
+    "WorkId": 1,
+    "DatacenterId": 1
+  },
+  //sqlsugar设置
+  "SqlSugarSettings": {
+    //Sqlsugar连接字符串配置
+    "ConnectionStrings": [
+      //{
+      //  "ConfigId": "Soa", //租户ID
+      //  "ConnectionString": "server=127.0.0.1;Database=ErpCore;Uid=root;Pwd=hsc123;CharSet=utf8mb4;", //连接字符串
+      //  "DbType": "MySql", //数据库类型
+      //  "IsAutoCloseConnection": true, //是否自动释放
+      //  "IsUnderLine": false //是否驼峰转下划线
+      //}
+      //{
+      //  "ConfigId": "U8", //租户ID
+      //  "ConnectionString": "server=127.0.0.1;Database=U8DemoData;Uid=root;Pwd=hsc123;CharSet=utf8mb4;", //连接字符串
+      //  "DbType": "MySql", //数据库类型
+      //  "IsAutoCloseConnection": true, //是否自动释放
+      //  "IsUnderLine": false //是否驼峰转下划线
+      //},
+      {
+        "ConfigId": "Soa", //租户ID
+        "ConnectionString": "Server=127.0.0.1;Database=ErpCore;User=sa;Password=sqlhan;MultipleActiveResultSets=True;", //连接字符串
+        "DbType": "SqlServer", //数据库类型
+        "IsAutoCloseConnection": true, //是否自动释放
+        "IsUnderLine": false, //是否驼峰转下划线
+        "EnableReadWriteSeparate": true,
+        "SlaveConnections": [
+          {
+            "ConnectionString": "从库1连接",
+            "HitRate": 10
+          },
+          {
+            "ConnectionString": "从库2连接",
+            "HitRate": 10
+          }
+        ]
+      },
+      {
+        "ConfigId": "U8", //租户ID
+        "ConnectionString": "Server=192.168.1.110;Database=UFDATA_666_2018;User=erpasync;Password=lht@1357;MultipleActiveResultSets=True;", //连接字符串
+        "DbType": "SqlServer", //数据库类型
+        "IsAutoCloseConnection": true, //是否自动释放
+        "IsUnderLine": false //是否驼峰转下划线
+      },
+      {
+        "ConfigId": "Test", //工厂生产测试数据存放的数据库
+        "ConnectionString": "Server=127.0.0.1;Database=ErpTest;User=sa;Password=sqlhan;MultipleActiveResultSets=True;", //连接字符串
+        "DbType": "SqlServer", //数据库类型
+        "IsAutoCloseConnection": true, //是否自动释放
+        "IsUnderLine": false //是否驼峰转下划线
+      }
+    ]
+  }
+}

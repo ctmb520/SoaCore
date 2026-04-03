@@ -1,0 +1,15 @@
+﻿global using Furion;
+global using Furion.DependencyInjection;
+global using Furion.FriendlyException;
+global using Microsoft.AspNetCore.Builder;
+global using Microsoft.AspNetCore.Hosting;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Hosting;
+global using Microsoft.Extensions.Logging;
+global using Soa.Core;
+global using SqlSugar;
+global using System.IO;
+global using System.Data;
+global using System.Collections;
+global using System.Linq.Expressions;
+global using System.Reflection;

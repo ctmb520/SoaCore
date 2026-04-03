@@ -1,0 +1,17 @@
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.SqlSugar.deps.json
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.SqlSugar.dll
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.SqlSugar.pdb
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlSugar.GeneratedMSBuildEditorConfig.editorconfig
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlSugar.AssemblyInfoInputs.cache
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlSugar.AssemblyInfo.cs
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlSugar.csproj.CoreCompileInputs.cache
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlSugar.dll
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\refint\Soa.SqlSugar.dll
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlSugar.pdb
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\ref\Soa.SqlSugar.dll
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlSugar.csproj.AssemblyReference.cache
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.SqlSugar.xml
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.Core.dll
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.Core.pdb
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\bin\Debug\net10.0\Soa.Core.xml
+E:\NewWork\SoaCore\Services\Soa.SqlSugar\obj\Debug\net10.0\Soa.SqlS.C4E4F1CC.Up2Date
